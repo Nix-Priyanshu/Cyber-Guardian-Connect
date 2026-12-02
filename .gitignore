@@ -1,0 +1,8 @@
+# accounts, encrypted connections and the encryption key must never be committed
+data/
+*.db
+secret.key
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
