@@ -120,8 +120,10 @@ div[data-testid="stAlert"] strong, div[data-testid="stAlertContainer"] strong {{
 /* sidebar */
 section[data-testid="stSidebar"] {{ background: {INK}; }}
 section[data-testid="stSidebar"] .stMarkdown, section[data-testid="stSidebar"] .stMarkdown *,
-section[data-testid="stSidebar"] label, section[data-testid="stSidebar"] label *,
-section[data-testid="stSidebar"] div[data-testid="stAlert"] * {{ color: #DCE6F2 !important; }}
+section[data-testid="stSidebar"] label, section[data-testid="stSidebar"] label * {{ color: #DCE6F2 !important; }}
+/* notice boxes in the sidebar have a light tint, so they need dark text (placed after the rule above) */
+section[data-testid="stSidebar"] div[data-testid="stAlert"] *,
+section[data-testid="stSidebar"] div[data-testid="stAlertContainer"] * {{ color: {INK} !important; }}
 section[data-testid="stSidebar"] div[data-testid="stCaptionContainer"] * {{ color: #9FB3CB; }}
 /* text typed into sidebar inputs/selects must stay dark on their white fields */
 section[data-testid="stSidebar"] input,
